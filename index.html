@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friend Connect Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <h2>Friend Connect</h2>
+    <div class="nav-right">
+      <span id="currentUser"></span>
+      <a href="requests.html">Friend Requests <span id="notificationBadge">0</span></a>
+      <button onclick="logout()" class="logout-btn">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2>All Users</h2>
+    <div id="userList" class="user-grid"></div>
+
+    <h2>Your Friends</h2>
+    <div id="friendsList" class="user-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

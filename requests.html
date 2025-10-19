@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friend Connect - Requests</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+    <h2>Friend Connect</h2>
+    <div class="nav-right">
+      <a href="index.html">Dashboard</a>
+      <span id="currentUser"></span>
+      <button onclick="logout()" class="logout-btn">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2>Received Requests</h2>
+    <div id="receivedRequests" class="user-grid"></div>
+
+    <h2>Sent Requests</h2>
+    <div id="sentRequests" class="user-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
